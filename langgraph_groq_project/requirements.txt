@@ -1,0 +1,6 @@
+langchain
+langgraph
+langchain-groq
+streamlit
+mlflow
+python-dotenv

@@ -1,0 +1,7 @@
+google-adk
+litellm
+ollama
+streamlit
+mlflow
+python-dotenv
+google-genai
